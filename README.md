@@ -1,2 +1,3 @@
-# althanaa-math-editor
-Althanaa School Math Editor
+# محرر المعادلات العربي
+
+محرر المعادلات باللغة العربية الخاص بمدرسة الثناء.
